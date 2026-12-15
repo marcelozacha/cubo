@@ -45,3 +45,8 @@ Contribuições são bem-vindas! Se você tem interesse em melhorar a visualiza�
 3.  **Implemente** novas funcionalidades ou correções de bugs (ex.: adicionar escala, rotação não uniforme ou formas geométricas mais complexas).
 4.  **Teste** suas alterações com cuidado.
 5.  Envie um **Pull Request** com documentação clara explicando as mudanças e um plano de testes abrangente.
+
+
+
+
+![Captura de tela 2026 12 13 175729](Captura%20de%20tela%202026-12-13%20175729.png)
