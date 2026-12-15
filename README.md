@@ -50,3 +50,6 @@ Contribuições são bem-vindas! Se você tem interesse em melhorar a visualiza�
 
 
 ![Captura de tela 2026 12 13 175729](Captura%20de%20tela%202026-12-13%20175729.png)
+
+
+![Captura de tela 2026 12 15 001426](Captura%20de%20tela%202026-12-15%20001426.png)
